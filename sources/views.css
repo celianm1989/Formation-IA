@@ -201,3 +201,12 @@ svg text{font-family:Inter,system-ui,sans-serif}
 .work-import{position:relative;font-size:14px}.work-import input{position:absolute;width:1px;height:1px;opacity:0}.work-import:focus-within{outline:3px solid var(--g);outline-offset:3px}
 @media(max-width:800px){.work-columns{grid-template-columns:minmax(0,1fr)}.work-steps{grid-template-columns:minmax(0,1fr)}.work-steps a{padding:10px 14px}.work-ratings label{grid-template-columns:minmax(0,1fr)}.top .sync{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Exemples corrigés et fiches visuelles */
+.prompt-example {display:grid;gap:12px;margin-block:24px}
+.prompt-example section,.memo-cards>div {padding:14px 16px;border:1px solid var(--line);border-inline-start:5px solid var(--g);border-radius:12px;background:var(--mist)}
+.prompt-example section:first-child {border-inline-start-color:var(--warnb);background:var(--warn)}
+.prompt-example section:last-child,.memo-cards>div:nth-child(even) {background:var(--card);border-inline-start-color:var(--gd)}
+.prompt-example h3,.memo-cards h3 {margin:0 0 6px;font-size:17px}
+.prompt-example pre {white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+.memo-cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-block:20px 28px}
+.memo-cards p {margin:0}
